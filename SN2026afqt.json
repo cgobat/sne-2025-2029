@@ -1,0 +1,890 @@
+{
+  "SN2026afqt": {
+    "schema": "https://github.com/astrocatalogs/supernovae/blob/1.0/SCHEMA.md",
+    "name": "SN2026afqt",
+    "sources": [
+      {
+        "alias": "1",
+        "name": "ZTF/ALeRCE",
+        "url": "https://alerce.online/object/ZTF26acbujyo"
+      },
+      {
+        "alias": "2",
+        "name": "TNS Discovery Report 328493",
+        "bibcode": "2026TNSTR4169....1O",
+        "url": "https://www.wis-tns.org/object/2026afqt/discovery-cert"
+      },
+      {
+        "alias": "3",
+        "name": "TNS Classification Report 25154",
+        "bibcode": "2026TNSCR4516....1R",
+        "url": "https://www.wis-tns.org/object/2026afqt/classification-cert"
+      },
+      {
+        "alias": "4",
+        "name": "TNS Classification Report 25187",
+        "bibcode": "2026TNSCR4577....1J"
+      },
+      {
+        "alias": "5",
+        "name": "TNS AstroNote 2026-322",
+        "bibcode": "2026TNSAN.322....1J",
+        "url": "https://www.wis-tns.org/astronotes/astronote/2026-322"
+      }
+    ],
+    "alias": [
+      {
+        "value": "ZTF26acbujyo",
+        "source": "1"
+      },
+      {
+        "value": "GOTO26lfl",
+        "source": "2"
+      }
+    ],
+    "discoverdate": [
+      {
+        "value": "2026-10-16",
+        "source": "2"
+      }
+    ],
+    "discoverer": [
+      {
+        "value": "GOTO",
+        "source": "2"
+      }
+    ],
+    "redshift": [
+      {
+        "value": "0.057",
+        "source": "3"
+      },
+      {
+        "value": "0.056",
+        "source": "4,5"
+      }
+    ],
+    "claimedtype": [
+      {
+        "value": "SLSN-I",
+        "source": "3,4,5"
+      }
+    ],
+    "photometry": [
+      {
+        "time": "61331.41233799979",
+        "u_time": "MJD",
+        "band": "r",
+        "magnitude": "18.45909",
+        "e_magnitude": "0.07237279",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61331.44297449989",
+        "u_time": "MJD",
+        "band": "i",
+        "magnitude": "18.815973",
+        "e_magnitude": "0.09322163",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61332.317546300124",
+        "u_time": "MJD",
+        "band": "i",
+        "magnitude": "18.463226",
+        "e_magnitude": "0.077837326",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61332.360046300106",
+        "u_time": "MJD",
+        "band": "r",
+        "magnitude": "18.242546",
+        "e_magnitude": "0.06544824",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61332.41436340008",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "18.013336",
+        "e_magnitude": "0.060074154",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61333.30168979988",
+        "u_time": "MJD",
+        "band": "r",
+        "magnitude": "18.031504",
+        "e_magnitude": "0.0617217",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61333.35920140008",
+        "u_time": "MJD",
+        "band": "i",
+        "magnitude": "18.31662",
+        "e_magnitude": "0.08210507",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61333.419675900135",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "17.8117",
+        "e_magnitude": "0.066267",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61333.419675900135",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "17.811651",
+        "e_magnitude": "0.06626691",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61334.26978009986",
+        "u_time": "MJD",
+        "band": "r",
+        "magnitude": "17.916826",
+        "e_magnitude": "0.05896084",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61337.48931710003",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "17.365667",
+        "e_magnitude": "0.060497038",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61338.35393519979",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "17.310034",
+        "e_magnitude": "0.05196738",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61338.3980556",
+        "u_time": "MJD",
+        "band": "r",
+        "magnitude": "17.41211",
+        "e_magnitude": "0.053371795",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61339.29085650016",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "17.238615",
+        "e_magnitude": "0.05352393",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61339.348437500186",
+        "u_time": "MJD",
+        "band": "i",
+        "magnitude": "17.594904",
+        "e_magnitude": "0.071277216",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61339.39880790003",
+        "u_time": "MJD",
+        "band": "r",
+        "magnitude": "17.353474",
+        "e_magnitude": "0.057489723",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61340.30940969987",
+        "u_time": "MJD",
+        "band": "i",
+        "magnitude": "17.491137",
+        "e_magnitude": "0.054563556",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61341.29231479997",
+        "u_time": "MJD",
+        "band": "i",
+        "magnitude": "17.336723",
+        "e_magnitude": "0.08862971",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61341.3902083002",
+        "u_time": "MJD",
+        "band": "r",
+        "magnitude": "17.202538",
+        "e_magnitude": "0.048109572",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61347.30005790014",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "16.738443",
+        "e_magnitude": "0.037713323",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61347.32787040016",
+        "u_time": "MJD",
+        "band": "i",
+        "magnitude": "17.037298",
+        "e_magnitude": "0.044210304",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61347.38913189992",
+        "u_time": "MJD",
+        "band": "r",
+        "magnitude": "16.857912",
+        "e_magnitude": "0.03327627",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61349.281944400165",
+        "u_time": "MJD",
+        "band": "i",
+        "magnitude": "16.911942",
+        "e_magnitude": "0.0370133",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61349.31848380016",
+        "u_time": "MJD",
+        "band": "r",
+        "magnitude": "16.787514",
+        "e_magnitude": "0.03963841",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61349.33649310004",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "16.679821",
+        "e_magnitude": "0.048091628",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61350.3165972",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "16.672169",
+        "e_magnitude": "0.036571182",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61350.33833329985",
+        "u_time": "MJD",
+        "band": "i",
+        "magnitude": "16.929949",
+        "e_magnitude": "0.037099857",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61350.380324100144",
+        "u_time": "MJD",
+        "band": "r",
+        "magnitude": "16.733889",
+        "e_magnitude": "0.033619735",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61351.30130789988",
+        "u_time": "MJD",
+        "band": "i",
+        "magnitude": "16.901945",
+        "e_magnitude": "0.037938043",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61351.395092600025",
+        "u_time": "MJD",
+        "band": "r",
+        "magnitude": "16.692198",
+        "e_magnitude": "0.04515469",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61352.2691434999",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "16.627659",
+        "e_magnitude": "0.036853377",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61352.30440969998",
+        "u_time": "MJD",
+        "band": "r",
+        "magnitude": "16.68887",
+        "e_magnitude": "0.04644662",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61352.36380789988",
+        "u_time": "MJD",
+        "band": "i",
+        "magnitude": "16.873823",
+        "e_magnitude": "0.036653817",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61353.264328700025",
+        "u_time": "MJD",
+        "band": "i",
+        "magnitude": "16.87454",
+        "e_magnitude": "0.038669635",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61353.29644680023",
+        "u_time": "MJD",
+        "band": "r",
+        "magnitude": "16.677498",
+        "e_magnitude": "0.0311099",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61353.4557523001",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "16.609201",
+        "e_magnitude": "0.035808884",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61354.27802080009",
+        "u_time": "MJD",
+        "band": "i",
+        "magnitude": "16.821484",
+        "e_magnitude": "0.038415562",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61354.37307870016",
+        "u_time": "MJD",
+        "band": "r",
+        "magnitude": "16.66964",
+        "e_magnitude": "0.03993616",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61354.3930902998",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "16.600254",
+        "e_magnitude": "0.04469809",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61355.25410880009",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "16.602715",
+        "e_magnitude": "0.02582015",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61355.30010419991",
+        "u_time": "MJD",
+        "band": "i",
+        "magnitude": "16.79968",
+        "e_magnitude": "0.042158574",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61355.34775459999",
+        "u_time": "MJD",
+        "band": "r",
+        "magnitude": "16.660713",
+        "e_magnitude": "0.044251665",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61356.22820599983",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "16.600517",
+        "e_magnitude": "0.037481844",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61356.296875",
+        "u_time": "MJD",
+        "band": "i",
+        "magnitude": "16.814314",
+        "e_magnitude": "0.0381462",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61356.37317130016",
+        "u_time": "MJD",
+        "band": "r",
+        "magnitude": "16.63245",
+        "e_magnitude": "0.03651437",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61366.21320600016",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "16.791224",
+        "e_magnitude": "0.034312095",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61366.26623839978",
+        "u_time": "MJD",
+        "band": "r",
+        "magnitude": "16.690323",
+        "e_magnitude": "0.033274926",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61366.32666670019",
+        "u_time": "MJD",
+        "band": "i",
+        "magnitude": "16.79984",
+        "e_magnitude": "0.047260188",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61367.170902799815",
+        "u_time": "MJD",
+        "band": "r",
+        "magnitude": "16.717094",
+        "e_magnitude": "0.03364911",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61368.252430600114",
+        "u_time": "MJD",
+        "band": "r",
+        "magnitude": "16.726603",
+        "e_magnitude": "0.035221092",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61369.2084144",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "16.871765",
+        "e_magnitude": "0.042047217",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61369.21002310002",
+        "u_time": "MJD",
+        "band": "i",
+        "magnitude": "16.853956",
+        "e_magnitude": "0.036566656",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61369.294699099846",
+        "u_time": "MJD",
+        "band": "r",
+        "magnitude": "16.741402",
+        "e_magnitude": "0.037497826",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61370.31084490009",
+        "u_time": "MJD",
+        "band": "i",
+        "magnitude": "16.87953",
+        "e_magnitude": "0.049114853",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61370.34079860011",
+        "u_time": "MJD",
+        "band": "r",
+        "magnitude": "16.789253",
+        "e_magnitude": "0.03862528",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61371.25307870004",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "16.998486",
+        "e_magnitude": "0.033157796",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61371.315243099816",
+        "u_time": "MJD",
+        "band": "r",
+        "magnitude": "16.807058",
+        "e_magnitude": "0.032813035",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61371.37248839997",
+        "u_time": "MJD",
+        "band": "i",
+        "magnitude": "16.87949",
+        "e_magnitude": "0.043683898",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61372.233356500044",
+        "u_time": "MJD",
+        "band": "i",
+        "magnitude": "16.917715",
+        "e_magnitude": "0.037682213",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61373.29030090012",
+        "u_time": "MJD",
+        "band": "i",
+        "magnitude": "16.938707",
+        "e_magnitude": "0.038473036",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61373.384756899904",
+        "u_time": "MJD",
+        "band": "r",
+        "magnitude": "16.882553",
+        "e_magnitude": "0.04145501",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61374.29561340017",
+        "u_time": "MJD",
+        "band": "r",
+        "magnitude": "16.907772",
+        "e_magnitude": "0.028229773",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61379.19072919991",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "17.47671",
+        "e_magnitude": "0.047098253",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61380.17327550007",
+        "u_time": "MJD",
+        "band": "i",
+        "magnitude": "17.1416",
+        "e_magnitude": "0.041020885",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61380.216053199954",
+        "u_time": "MJD",
+        "band": "r",
+        "magnitude": "17.143808",
+        "e_magnitude": "0.04056899",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61381.18142359983",
+        "u_time": "MJD",
+        "band": "i",
+        "magnitude": "17.156776",
+        "e_magnitude": "0.04286364",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61382.26483799983",
+        "u_time": "MJD",
+        "band": "r",
+        "magnitude": "17.223429",
+        "e_magnitude": "0.039134767",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61383.14510420011",
+        "u_time": "MJD",
+        "band": "r",
+        "magnitude": "17.273333",
+        "e_magnitude": "0.04726499",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61383.209351900034",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "17.729183",
+        "e_magnitude": "0.066671684",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61383.24170139991",
+        "u_time": "MJD",
+        "band": "i",
+        "magnitude": "17.182386",
+        "e_magnitude": "0.081462845",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61384.23859950015",
+        "u_time": "MJD",
+        "band": "r",
+        "magnitude": "17.317177",
+        "e_magnitude": "0.035687424",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61385.245231499895",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "17.889574",
+        "e_magnitude": "0.063271426",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61385.26567129977",
+        "u_time": "MJD",
+        "band": "i",
+        "magnitude": "17.291811",
+        "e_magnitude": "0.038245894",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      },
+      {
+        "time": "61387.25378469983",
+        "u_time": "MJD",
+        "band": "i",
+        "magnitude": "17.375147",
+        "e_magnitude": "0.05616079",
+        "system": "AB",
+        "telescope": "P48",
+        "instrument": "ZTF",
+        "source": "1"
+      }
+    ]
+  }
+}
