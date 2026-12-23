@@ -1,0 +1,1322 @@
+{
+  "SN2026fvx": {
+    "schema": "https://github.com/astrocatalogs/supernovae/blob/1.0/SCHEMA.md",
+    "name": "SN2026fvx",
+    "sources": [
+      {
+        "alias": "1",
+        "name": "TNS",
+        "url": "https://www.wis-tns.org/object/2026fvx"
+      },
+      {
+        "alias": "2",
+        "name": "TNS Discovery Report 294890",
+        "bibcode": "2026TNSTR1159....1O",
+        "url": "https://www.wis-tns.org/object/2026fvx/discovery-cert"
+      },
+      {
+        "alias": "3",
+        "name": "TNS Classification Report 23289",
+        "bibcode": "2026TNSCR1168....1Z",
+        "url": "https://www.wis-tns.org/object/2026fvx/classification-cert"
+      },
+      {
+        "alias": "4",
+        "name": "TNS AstroNote 2026-75",
+        "bibcode": "2026TNSAN..75....1K",
+        "url": "https://www.wis-tns.org/astronotes/astronote/2026-75"
+      },
+      {
+        "alias": "5",
+        "name": "TNS AstroNote 2026-76",
+        "bibcode": "2026TNSAN..76....1L",
+        "url": "https://www.wis-tns.org/astronotes/astronote/2026-76"
+      },
+      {
+        "alias": "6",
+        "name": "TNS AstroNote 2026-102",
+        "bibcode": "2026TNSAN.102....1L",
+        "url": "https://www.wis-tns.org/astronotes/astronote/2026-102"
+      },
+      {
+        "alias": "7",
+        "name": "ASAS-SN via Astro-COLIBRI",
+        "url": "https://astro-colibri.com/event:TNS2026fvx"
+      }
+    ],
+    "alias": [
+      {
+        "value": "ZTF26aamqluf",
+        "source": "1"
+      },
+      {
+        "value": "ATLAS26dgt",
+        "source": "1"
+      }
+    ],
+    "discoverdate": [
+      {
+        "value": "2026-03-17",
+        "source": "2"
+      }
+    ],
+    "discoverer": [
+      {
+        "value": "LAST",
+        "source": "2"
+      }
+    ],
+    "redshift": [
+      {
+        "value": "0.004846",
+        "source": "3"
+      }
+    ],
+    "claimedtype": [
+      {
+        "value": "SN Ia",
+        "source": "3,4,5"
+      }
+    ],
+    "photometry": [
+      {
+        "time": "61112.14645720989",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "18.206555360947156",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "upperlimit": true,
+        "source": "7"
+      },
+      {
+        "time": "61112.30802100307",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "18.093096130533294",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "upperlimit": true,
+        "source": "7"
+      },
+      {
+        "time": "61112.40184634458",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "17.78849226914825",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "upperlimit": true,
+        "source": "7"
+      },
+      {
+        "time": "61113.14827447819",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "18.099527141582833",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "upperlimit": true,
+        "source": "7"
+      },
+      {
+        "time": "61113.1963299845",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "17.586389180000516",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "upperlimit": true,
+        "source": "7"
+      },
+      {
+        "time": "61116.07",
+        "u_time": "MJD",
+        "magnitude": "20.9",
+        "system": "AB",
+        "telescope": "LAST",
+        "upperlimit": true,
+        "upperlimitsigma": "5",
+        "source": "4"
+      },
+      {
+        "time": "61116.191493506914",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "17.964468195270406",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "upperlimit": true,
+        "source": "7"
+      },
+      {
+        "time": "61116.39997447861",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "18.37908616204981",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "upperlimit": true,
+        "source": "7"
+      },
+      {
+        "time": "61116.942687",
+        "u_time": "MJD",
+        "magnitude": "19.64",
+        "e_magnitude": "0.09",
+        "system": "AB",
+        "telescope": "LAST",
+        "includeshost": false,
+        "source": "4"
+      },
+      {
+        "time": "61116.986117",
+        "u_time": "MJD",
+        "magnitude": "19.41",
+        "e_magnitude": "0.08",
+        "system": "AB",
+        "telescope": "LAST",
+        "includeshost": false,
+        "source": "4"
+      },
+      {
+        "time": "61117.029515",
+        "u_time": "MJD",
+        "magnitude": "19.26",
+        "e_magnitude": "0.08",
+        "system": "AB",
+        "telescope": "LAST",
+        "includeshost": false,
+        "source": "4"
+      },
+      {
+        "time": "61117.072950",
+        "u_time": "MJD",
+        "magnitude": "19.09",
+        "e_magnitude": "0.08",
+        "system": "AB",
+        "telescope": "LAST",
+        "includeshost": false,
+        "source": "4"
+      },
+      {
+        "time": "61117.145173664205",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "17.977036151684135",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "upperlimit": true,
+        "source": "7"
+      },
+      {
+        "time": "61117.23206647175",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "17.58809061971909",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "upperlimit": true,
+        "source": "7"
+      },
+      {
+        "time": "61117.44097733466",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "18.144572969342676",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "upperlimit": true,
+        "source": "7"
+      },
+      {
+        "time": "61117.521",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "17.99",
+        "e_magnitude": "0.06",
+        "system": "AB",
+        "telescope": "SLT",
+        "observatory": "Lulin Observatory",
+        "includeshost": false,
+        "source": "5"
+      },
+      {
+        "time": "61117.524",
+        "u_time": "MJD",
+        "band": "r",
+        "magnitude": "17.97",
+        "e_magnitude": "0.06",
+        "system": "AB",
+        "telescope": "SLT",
+        "observatory": "Lulin Observatory",
+        "includeshost": false,
+        "source": "5"
+      },
+      {
+        "time": "61117.528",
+        "u_time": "MJD",
+        "band": "i",
+        "magnitude": "18.16",
+        "e_magnitude": "0.06",
+        "system": "AB",
+        "telescope": "SLT",
+        "observatory": "Lulin Observatory",
+        "includeshost": false,
+        "source": "5"
+      },
+      {
+        "time": "61117.531",
+        "u_time": "MJD",
+        "band": "z",
+        "magnitude": "18.11",
+        "e_magnitude": "0.10",
+        "system": "AB",
+        "telescope": "SLT",
+        "observatory": "Lulin Observatory",
+        "includeshost": false,
+        "source": "5"
+      },
+      {
+        "time": "61118.31437192803",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "17.1665936663204",
+        "e_magnitude": "0.09532175655761145",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61118.42541083717",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "17.006372444680082",
+        "e_magnitude": "0.088663128010194",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61119.25842574076",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "16.492239994335126",
+        "e_magnitude": "0.05244305442400888",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61120.12657946566",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "16.04047425439493",
+        "e_magnitude": "0.05133351732322942",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61120.20557984182",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "15.945544268126133",
+        "e_magnitude": "0.05194184180686839",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61120.40036776243",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "15.806482611862231",
+        "e_magnitude": "0.04128313567458544",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61121.240044824626",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "15.50064344375597",
+        "e_magnitude": "0.03225207117304429",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61121.45535400944",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "15.377391296453837",
+        "e_magnitude": "0.02098584516604411",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61122.114273483865",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "15.125248526193234",
+        "e_magnitude": "0.02613034395798596",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61123.293677791255",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "14.781286104416546",
+        "e_magnitude": "0.014727376132966815",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61123.413917989004",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "14.684209932265468",
+        "e_magnitude": "0.014296221854780652",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61124.26097085839",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "14.443743469357624",
+        "e_magnitude": "0.01250583312760939",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61124.398223048775",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "14.43333859546256",
+        "e_magnitude": "0.010974447908001143",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61125.13180022562",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "14.26984803024565",
+        "e_magnitude": "0.01625386766247906",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61131.252576607236",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "13.334181913507626",
+        "e_magnitude": "0.006529521440380296",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61134.405385491904",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "13.243519333884429",
+        "e_magnitude": "0.007862156021317509",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61135.30536798993",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "13.222432253200926",
+        "e_magnitude": "0.006903438550528075",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61136.18834904806",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "13.251510757745846",
+        "e_magnitude": "0.005730248577791733",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61136.2042",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "13.14",
+        "system": "AB",
+        "telescope": "SEO 0.5m",
+        "observatory": "Stone Edge Observatory",
+        "source": "6"
+      },
+      {
+        "time": "61136.2090",
+        "u_time": "MJD",
+        "band": "r",
+        "magnitude": "13.06",
+        "system": "AB",
+        "telescope": "SEO 0.5m",
+        "observatory": "Stone Edge Observatory",
+        "source": "6"
+      },
+      {
+        "time": "61136.2146",
+        "u_time": "MJD",
+        "band": "i",
+        "magnitude": "13.43",
+        "system": "AB",
+        "telescope": "SEO 0.5m",
+        "observatory": "Stone Edge Observatory",
+        "source": "6"
+      },
+      {
+        "time": "61136.37276718362",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "13.15309412971531",
+        "e_magnitude": "0.00962816686182234",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61138.2424",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "13.06",
+        "system": "AB",
+        "telescope": "SEO 0.5m",
+        "observatory": "Stone Edge Observatory",
+        "source": "6"
+      },
+      {
+        "time": "61138.2424",
+        "u_time": "MJD",
+        "band": "r",
+        "magnitude": "13.01",
+        "system": "AB",
+        "telescope": "SEO 0.5m",
+        "observatory": "Stone Edge Observatory",
+        "source": "6"
+      },
+      {
+        "time": "61138.2465",
+        "u_time": "MJD",
+        "band": "i",
+        "magnitude": "13.35",
+        "system": "AB",
+        "telescope": "SEO 0.5m",
+        "observatory": "Stone Edge Observatory",
+        "source": "6"
+      },
+      {
+        "time": "61139.270648779035",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "13.275656059590528",
+        "e_magnitude": "0.008399327840924304",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61141.2004986438",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "13.378707839539615",
+        "e_magnitude": "0.008812114662443735",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61145.354113312205",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "13.623187221543178",
+        "e_magnitude": "0.007799949494425486",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61146.2438889224",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "13.695596949169522",
+        "e_magnitude": "0.006124963821584868",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61147.14776582752",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "13.769558235800709",
+        "e_magnitude": "0.0122956205356391",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61147.261029446345",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "13.793207778121626",
+        "e_magnitude": "0.011489548020871966",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61147.402136518",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "13.761617561511954",
+        "e_magnitude": "0.011139501325727642",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61148.19272668018",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "13.823802388967351",
+        "e_magnitude": "0.006578551960227989",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61149.36995232835",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "13.958628337863782",
+        "e_magnitude": "0.013048416618867667",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61151.23141933102",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "14.14760221438596",
+        "e_magnitude": "0.01075280234733269",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61151.41510756655",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "14.12504807185551",
+        "e_magnitude": "0.009934296192704334",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61152.32365772749",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "14.152968927075285",
+        "e_magnitude": "0.012686254691930111",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61153.321408404816",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "14.316577863087419",
+        "e_magnitude": "0.014731885386508745",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61154.13686016978",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "14.428984396473323",
+        "e_magnitude": "0.02095495258894533",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61154.32714476468",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "14.364650549400537",
+        "e_magnitude": "0.015452425200705255",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61155.15353550529",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "14.566618807265415",
+        "e_magnitude": "0.02024128455458119",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61155.3242351079",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "14.498692618030482",
+        "e_magnitude": "0.01873099550655602",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61156.25820875758",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "14.565283249873154",
+        "e_magnitude": "0.02381441691962444",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61157.266993121244",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "14.63123984901069",
+        "e_magnitude": "0.02495904238810948",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61157.41241756765",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "14.75403970262841",
+        "e_magnitude": "0.02472371391524293",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61159.48978786465",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "14.86895973610429",
+        "e_magnitude": "0.029003586551842174",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61163.22497355923",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "15.157431452376388",
+        "e_magnitude": "0.04757866526872604",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61163.35464678829",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "15.197352930140953",
+        "e_magnitude": "0.040532651480507775",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61164.30537343553",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "15.298231041675528",
+        "e_magnitude": "0.032887226648900744",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61165.33076428048",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "15.392138332139163",
+        "e_magnitude": "0.029726837213417796",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61166.30316866422",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "15.390105526367911",
+        "e_magnitude": "0.01969594471090837",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61167.39553610919",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "15.459784768454341",
+        "e_magnitude": "0.032554143016270784",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61168.25973109012",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "15.550445285961265",
+        "e_magnitude": "0.018202191232670698",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61169.19725128481",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "15.614226283708945",
+        "e_magnitude": "0.03398875097314519",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61169.33708805544",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "15.558937558548106",
+        "e_magnitude": "0.05134230475224814",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61170.207937272266",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "15.64442643380036",
+        "e_magnitude": "0.028787814081658897",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61172.13957459697",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "15.812841308196894",
+        "e_magnitude": "0.04197619595960491",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61172.32743244587",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "15.68486386154694",
+        "e_magnitude": "0.03622337333287986",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61173.38397485918",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "15.81377903046993",
+        "e_magnitude": "0.0433585870580137",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61177.34767826833",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "15.88775780888635",
+        "e_magnitude": "0.05064799923248423",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61180.3988245544",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "16.066975618765373",
+        "e_magnitude": "0.054888787721485616",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61181.26402526427",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "16.031958732512074",
+        "e_magnitude": "0.04393678974253475",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61182.36740838247",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "16.024084294442147",
+        "e_magnitude": "0.05878405398617998",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61183.321404471375",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "16.06097240359742",
+        "e_magnitude": "0.057468093555358916",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61184.146939288206",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "15.939352028269742",
+        "e_magnitude": "0.0715001828941821",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61184.34055784531",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "16.025701863998446",
+        "e_magnitude": "0.05516187403210908",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61185.22776437892",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "16.166223610534416",
+        "e_magnitude": "0.07474442740702054",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61186.341282314774",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "16.05142581059623",
+        "e_magnitude": "0.06318191477771944",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61187.33024318097",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "16.085007646384078",
+        "e_magnitude": "0.12137800916759872",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61188.36958077938",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "16.01508518370757",
+        "e_magnitude": "0.07394549961885573",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61189.187086765036",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "16.028057950148686",
+        "e_magnitude": "0.08772682275085326",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61190.30336058062",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "16.145264034502354",
+        "e_magnitude": "0.10318736767114431",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61190.361940995324",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "16.066879950074718",
+        "e_magnitude": "0.09550722734805248",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61192.28446641689",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "16.14804106715941",
+        "e_magnitude": "0.06524676531033269",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61195.35251203707",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "16.373837771410003",
+        "e_magnitude": "0.06616963842353339",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61196.31343746154",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "16.36870076315876",
+        "e_magnitude": "0.06971438477349307",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61196.349992854986",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "16.314599635223622",
+        "e_magnitude": "0.057555280562603124",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61202.34087714894",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "16.442674010561095",
+        "e_magnitude": "0.05890673775763123",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61203.25966480343",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "16.409095451407037",
+        "e_magnitude": "0.094071656388486",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61205.28818076011",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "16.347837540591943",
+        "e_magnitude": "0.06482939570598857",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61210.31445119608",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "16.485064054031483",
+        "e_magnitude": "0.06879999796076748",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61211.198187086266",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "16.49664908107761",
+        "e_magnitude": "0.06954572317097642",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61212.258787824154",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "16.392159172254793",
+        "e_magnitude": "0.08209940754229256",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61213.17022424765",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "16.533418710858694",
+        "e_magnitude": "0.09111357062007747",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61214.17314452166",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "16.611566130767077",
+        "e_magnitude": "0.1313000487667731",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61215.16580755799",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "16.421708183055898",
+        "e_magnitude": "0.1336525648310899",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61215.19685511873",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "16.663029614349572",
+        "e_magnitude": "0.1365066372933337",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61216.28690488419",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "16.55213214035478",
+        "e_magnitude": "0.10123632753862416",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61217.186176811345",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "15.819157740737458",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "upperlimit": true,
+        "source": "7"
+      },
+      {
+        "time": "61219.28484730314",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "16.916912964862735",
+        "e_magnitude": "0.15975460426084023",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61223.27652246536",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "16.887058732980304",
+        "e_magnitude": "0.08839402696848801",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61229.256867027376",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "16.62192887109472",
+        "e_magnitude": "0.09437469819279926",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61233.156238485746",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "16.847409193349666",
+        "e_magnitude": "0.07527857456562669",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61236.14612499997",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "16.83603687851646",
+        "e_magnitude": "0.10363345222095564",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61248.15610690197",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "16.720268443262526",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "upperlimit": true,
+        "source": "7"
+      },
+      {
+        "time": "61249.1562999518",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "16.604913076238102",
+        "e_magnitude": "0.19413761818736147",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61251.136230650205",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "16.537019424419118",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "upperlimit": true,
+        "source": "7"
+      },
+      {
+        "time": "61253.13479669951",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "17.06897852896846",
+        "e_magnitude": "0.1466003297363061",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61254.13957317887",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "17.536428059944726",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "upperlimit": true,
+        "source": "7"
+      },
+      {
+        "time": "61256.13012853777",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "17.125118248662826",
+        "e_magnitude": "0.14700048779952746",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61258.137893159874",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "17.22758057036954",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "upperlimit": true,
+        "source": "7"
+      },
+      {
+        "time": "61260.13117241603",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "17.15719541376044",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "upperlimit": true,
+        "source": "7"
+      },
+      {
+        "time": "61261.1193635792",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "16.02698585956845",
+        "e_magnitude": "0.10179398036688957",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "source": "7"
+      },
+      {
+        "time": "61265.11740799373",
+        "u_time": "MJD",
+        "band": "g",
+        "magnitude": "16.822821648532333",
+        "system": "AB",
+        "telescope": "ASAS-SN",
+        "upperlimit": true,
+        "source": "7"
+      }
+    ]
+  }
+}
