@@ -1,0 +1,66 @@
+{
+  "SN2026sqf": {
+    "schema": "https://github.com/astrocatalogs/supernovae/blob/1.0/SCHEMA.md",
+    "name": "SN2026sqf",
+    "sources": [
+      {
+        "alias": "1",
+        "name": "TNS Discovery Report 313386",
+        "bibcode": "2026TNSTR2837....1W",
+        "url": "https://www.wis-tns.org/object/2026sqf/discovery-cert"
+      },
+      {
+        "alias": "2",
+        "name": "TNS Classification Report 24188",
+        "bibcode": "2026TNSCR2843....1B",
+        "url": "https://www.wis-tns.org/object/2026sqf/classification-cert"
+      },
+      {
+        "alias": "3",
+        "name": "TNS Classification Report 24427",
+        "bibcode": "2026TNSCR3212....1R"
+      },
+      {
+        "alias": "4",
+        "name": "TNS AstroNote 2026-230",
+        "url": "https://www.wis-tns.org/astronotes/astronote/2026-230"
+      },
+      {
+        "alias": "5",
+        "name": "TNS AstroNote 2026-240",
+        "bibcode": "2026TNSAN.240....1R",
+        "url": "https://www.wis-tns.org/astronotes/astronote/2026-240"
+      }
+    ],
+    "alias": [
+      {
+        "value": "ZTF26abfmmvq",
+        "source": "5"
+      }
+    ],
+    "discoverdate": [
+      {
+        "value": "2026-07-08",
+        "source": "1"
+      }
+    ],
+    "discoverer": [
+      {
+        "value": "Patrick Wiggins",
+        "source": "1"
+      }
+    ],
+    "redshift": [
+      {
+        "value": "0.003312",
+        "source": "3"
+      }
+    ],
+    "claimedtype": [
+      {
+        "value": "SN Ia-CSM",
+        "source": "3,4,5"
+      }
+    ]
+  }
+}
