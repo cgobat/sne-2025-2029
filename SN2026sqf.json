@@ -61,6 +61,12 @@
         "value": "SN Ia-CSM",
         "source": "3,4,5"
       }
+    ],
+    "host": [
+      {
+        "value": "NGC3310",
+        "source": "1"
+      }
     ]
   }
 }
