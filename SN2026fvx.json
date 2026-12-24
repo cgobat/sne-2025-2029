@@ -41,7 +41,8 @@
       {
         "alias": "7",
         "name": "ASAS-SN via Astro-COLIBRI",
-        "url": "https://astro-colibri.com/event:TNS2026fvx"
+        "url": "https://astro-colibri.com/event:TNS2026fvx",
+        "secondary": true
       }
     ],
     "alias": [
